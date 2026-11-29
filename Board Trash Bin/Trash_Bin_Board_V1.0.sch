@@ -8187,7 +8187,7 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 </class>
 </classes>
 <parts>
-<part name="M1" library="diy-modules_lcd" deviceset="ARDUINO-NANO-3.0" device=""/>
+<part name="NANO_V3.0" library="diy-modules_lcd" deviceset="ARDUINO-NANO-3.0" device=""/>
 <part name="J1" library="con-jack" deviceset="JACK-PLUG" device="0"/>
 <part name="SUPPLY1" library="supply2" deviceset="GND" device=""/>
 <part name="SUPPLY2" library="supply2" deviceset="+5V" device=""/>
@@ -8233,13 +8233,18 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 <part name="SUPPLY23" library="supply2" deviceset="+5V" device=""/>
 <part name="J4" library="SparkFun-Connectors" deviceset="CONN_02" device=""/>
 <part name="J5" library="SparkFun-Connectors" deviceset="CONN_02" device=""/>
+<part name="J6" library="SparkFun-Connectors" deviceset="CONN_03" device="" value="SERVO"/>
+<part name="SUPPLY24" library="supply2" deviceset="+5V" device=""/>
+<part name="SUPPLY25" library="supply2" deviceset="GND" device=""/>
+<part name="J7" library="SparkFun-Connectors" deviceset="CONN_03" device="1X03_NO_SILK"/>
+<part name="SUPPLY26" library="supply2" deviceset="GND" device=""/>
 </parts>
 <sheets>
 <sheet>
 <plain>
 </plain>
 <instances>
-<instance part="M1" gate="G$1" x="27.94" y="50.8"/>
+<instance part="NANO_V3.0" gate="G$1" x="27.94" y="50.8"/>
 <instance part="J1" gate="G$1" x="25.4" y="2.54"/>
 <instance part="SUPPLY1" gate="GND" x="33.02" y="-5.08"/>
 <instance part="SUPPLY2" gate="+5V" x="33.02" y="10.16"/>
@@ -8293,6 +8298,11 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 <instance part="SUPPLY23" gate="+5V" x="30.48" y="-10.16"/>
 <instance part="J4" gate="G$1" x="55.88" y="-27.94"/>
 <instance part="J5" gate="G$1" x="142.24" y="93.98" rot="R180"/>
+<instance part="J6" gate="J$1" x="58.42" y="33.02"/>
+<instance part="SUPPLY24" gate="+5V" x="71.12" y="33.02" rot="R270"/>
+<instance part="SUPPLY25" gate="GND" x="71.12" y="30.48" rot="R90"/>
+<instance part="J7" gate="J$1" x="147.32" y="58.42" rot="R180"/>
+<instance part="SUPPLY26" gate="GND" x="134.62" y="58.42" rot="R270"/>
 </instances>
 <busses>
 </busses>
@@ -8313,7 +8323,7 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 </segment>
 <segment>
 <pinref part="SUPPLY4" gate="GND" pin="GND"/>
-<pinref part="M1" gate="G$1" pin="GND.1"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="GND.1"/>
 <wire x1="5.08" y1="60.96" x2="7.62" y2="60.96" width="0.1524" layer="91"/>
 </segment>
 <segment>
@@ -8394,6 +8404,16 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 <wire x1="27.94" y1="-20.32" x2="30.48" y2="-20.32" width="0.1524" layer="91"/>
 <junction x="30.48" y="-20.32"/>
 </segment>
+<segment>
+<pinref part="J6" gate="J$1" pin="1"/>
+<pinref part="SUPPLY25" gate="GND" pin="GND"/>
+<wire x1="66.04" y1="30.48" x2="68.58" y2="30.48" width="0.1524" layer="91"/>
+</segment>
+<segment>
+<pinref part="SUPPLY26" gate="GND" pin="GND"/>
+<pinref part="J7" gate="J$1" pin="2"/>
+<wire x1="137.16" y1="58.42" x2="139.7" y2="58.42" width="0.1524" layer="91"/>
+</segment>
 </net>
 <net name="+5V" class="0">
 <segment>
@@ -8407,7 +8427,7 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 </segment>
 <segment>
 <pinref part="SUPPLY3" gate="+5V" pin="+5V"/>
-<pinref part="M1" gate="G$1" pin="5V"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="5V"/>
 <wire x1="48.26" y1="60.96" x2="45.72" y2="60.96" width="0.1524" layer="91"/>
 </segment>
 <segment>
@@ -8460,10 +8480,15 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 <wire x1="27.94" y1="-15.24" x2="30.48" y2="-15.24" width="0.1524" layer="91"/>
 <wire x1="30.48" y1="-15.24" x2="30.48" y2="-12.7" width="0.1524" layer="91"/>
 </segment>
+<segment>
+<pinref part="J6" gate="J$1" pin="2"/>
+<pinref part="SUPPLY24" gate="+5V" pin="+5V"/>
+<wire x1="66.04" y1="33.02" x2="68.58" y2="33.02" width="0.1524" layer="91"/>
+</segment>
 </net>
 <net name="SVA" class="0">
 <segment>
-<pinref part="M1" gate="G$1" pin="D9"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="D9"/>
 <wire x1="7.62" y1="40.64" x2="5.08" y2="40.64" width="0.1524" layer="91"/>
 <label x="5.08" y="40.64" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
@@ -8476,7 +8501,7 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 </net>
 <net name="ECHO" class="0">
 <segment>
-<pinref part="M1" gate="G$1" pin="D2"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="D2"/>
 <wire x1="7.62" y1="58.42" x2="5.08" y2="58.42" width="0.1524" layer="91"/>
 <label x="5.08" y="58.42" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
@@ -8488,7 +8513,7 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 </net>
 <net name="TRIG" class="0">
 <segment>
-<pinref part="M1" gate="G$1" pin="D3"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="D3"/>
 <wire x1="7.62" y1="55.88" x2="5.08" y2="55.88" width="0.1524" layer="91"/>
 <label x="5.08" y="55.88" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
@@ -8507,7 +8532,7 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 </net>
 <net name="RXD" class="0">
 <segment>
-<pinref part="M1" gate="G$1" pin="D11/MOSI"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="D11/MOSI"/>
 <wire x1="7.62" y1="35.56" x2="5.08" y2="35.56" width="0.1524" layer="91"/>
 <label x="5.08" y="35.56" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
@@ -8524,7 +8549,7 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 <label x="129.54" y="48.26" size="1.27" layer="95" xref="yes"/>
 </segment>
 <segment>
-<pinref part="M1" gate="G$1" pin="D12/MISO"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="D12/MISO"/>
 <wire x1="7.62" y1="33.02" x2="5.08" y2="33.02" width="0.1524" layer="91"/>
 <label x="5.08" y="33.02" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
@@ -8575,22 +8600,18 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 <segment>
 <pinref part="S2" gate="1" pin="P1"/>
 <wire x1="27.94" y1="88.9" x2="25.4" y2="88.9" width="0.1524" layer="91"/>
-<wire x1="25.4" y1="88.9" x2="25.4" y2="91.44" width="0.1524" layer="91"/>
-<pinref part="S2" gate="1" pin="P"/>
-<wire x1="25.4" y1="91.44" x2="25.4" y2="93.98" width="0.1524" layer="91"/>
-<wire x1="27.94" y1="91.44" x2="25.4" y2="91.44" width="0.1524" layer="91"/>
-<junction x="25.4" y="91.44"/>
+<wire x1="25.4" y1="88.9" x2="25.4" y2="93.98" width="0.1524" layer="91"/>
 <label x="25.4" y="93.98" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
-<pinref part="M1" gate="G$1" pin="D10"/>
-<wire x1="7.62" y1="38.1" x2="5.08" y2="38.1" width="0.1524" layer="91"/>
-<label x="5.08" y="38.1" size="1.27" layer="95" rot="R180" xref="yes"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="D8"/>
+<wire x1="7.62" y1="43.18" x2="5.08" y2="43.18" width="0.1524" layer="91"/>
+<label x="5.08" y="43.18" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
 <net name="SW1" class="0">
 <segment>
-<pinref part="M1" gate="G$1" pin="D4"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="D4"/>
 <wire x1="7.62" y1="53.34" x2="5.08" y2="53.34" width="0.1524" layer="91"/>
 <label x="5.08" y="53.34" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
@@ -8607,26 +8628,36 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 </net>
 <net name="SPK2" class="0">
 <segment>
-<pinref part="U$1" gate="G$1" pin="SPK_2"/>
-<wire x1="114.3" y1="60.96" x2="116.84" y2="60.96" width="0.1524" layer="91"/>
-<label x="116.84" y="60.96" size="1.27" layer="95" xref="yes"/>
-</segment>
-<segment>
 <pinref part="U$2" gate="G$1" pin="IN.L"/>
 <wire x1="121.92" y1="-2.54" x2="127" y2="-2.54" width="0.1524" layer="91"/>
 <label x="127" y="-2.54" size="1.27" layer="95" xref="yes"/>
 </segment>
-</net>
-<net name="SPK1" class="0">
 <segment>
 <pinref part="U$1" gate="G$1" pin="SPK_1"/>
 <wire x1="114.3" y1="55.88" x2="116.84" y2="55.88" width="0.1524" layer="91"/>
 <label x="116.84" y="55.88" size="1.27" layer="95" xref="yes"/>
 </segment>
 <segment>
+<pinref part="J7" gate="J$1" pin="3"/>
+<wire x1="139.7" y1="55.88" x2="137.16" y2="55.88" width="0.1524" layer="91"/>
+<label x="137.16" y="55.88" size="1.27" layer="95" rot="R180" xref="yes"/>
+</segment>
+</net>
+<net name="SPK1" class="0">
+<segment>
 <pinref part="U$2" gate="G$1" pin="IN.R"/>
 <wire x1="121.92" y1="2.54" x2="127" y2="2.54" width="0.1524" layer="91"/>
 <label x="127" y="2.54" size="1.27" layer="95" xref="yes"/>
+</segment>
+<segment>
+<pinref part="U$1" gate="G$1" pin="SPK_2"/>
+<wire x1="114.3" y1="60.96" x2="116.84" y2="60.96" width="0.1524" layer="91"/>
+<label x="116.84" y="60.96" size="1.27" layer="95" xref="yes"/>
+</segment>
+<segment>
+<pinref part="J7" gate="J$1" pin="1"/>
+<wire x1="139.7" y1="60.96" x2="137.16" y2="60.96" width="0.1524" layer="91"/>
+<label x="137.16" y="60.96" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
 <net name="SDA" class="0">
@@ -8636,7 +8667,7 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 <label x="66.04" y="91.44" size="1.27" layer="95" xref="yes"/>
 </segment>
 <segment>
-<pinref part="M1" gate="G$1" pin="A4"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="A4"/>
 <wire x1="45.72" y1="50.8" x2="48.26" y2="50.8" width="0.1524" layer="91"/>
 <label x="48.26" y="50.8" size="1.27" layer="95" xref="yes"/>
 </segment>
@@ -8653,7 +8684,7 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 <label x="66.04" y="83.82" size="1.27" layer="95" xref="yes"/>
 </segment>
 <segment>
-<pinref part="M1" gate="G$1" pin="A5"/>
+<pinref part="NANO_V3.0" gate="G$1" pin="A5"/>
 <wire x1="45.72" y1="53.34" x2="48.26" y2="53.34" width="0.1524" layer="91"/>
 <label x="48.26" y="53.34" size="1.27" layer="95" xref="yes"/>
 </segment>
@@ -8675,6 +8706,18 @@ Source: http://www.murata.com .. GRM43DR72E224KW01.pdf</description>
 <pinref part="J5" gate="G$1" pin="2"/>
 <pinref part="X4" gate="-3" pin="S"/>
 <wire x1="134.62" y1="91.44" x2="127" y2="91.44" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="SVB" class="0">
+<segment>
+<pinref part="NANO_V3.0" gate="G$1" pin="D10"/>
+<wire x1="7.62" y1="38.1" x2="5.08" y2="38.1" width="0.1524" layer="91"/>
+<label x="5.08" y="38.1" size="1.27" layer="95" rot="R180" xref="yes"/>
+</segment>
+<segment>
+<pinref part="J6" gate="J$1" pin="3"/>
+<wire x1="66.04" y1="35.56" x2="68.58" y2="35.56" width="0.1524" layer="91"/>
+<label x="68.58" y="35.56" size="1.27" layer="95" xref="yes"/>
 </segment>
 </net>
 </nets>
